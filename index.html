@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея Собачек</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1 class="title">Генератор Собачек</h1>
+
+        <!-- Блок управления -->
+        <div class="controls">
+            <button class="button" id="load-btn">Загрузить пёсиков</button>
+            <p class="error-message hidden" id="error-msg">Произошла ошибка при загрузке. Попробуйте снова.</p>
+        </div>
+
+        <!-- Лоадер -->
+        <div class="loader hidden" id="loader">
+            <div class="loader__spinner"></div>
+            <span class="loader__text">Загружаем хвостатых...</span>
+        </div>
+
+        <!-- Контейнер для галереи -->
+        <div class="gallery" id="gallery">
+        </div>
+    </main>
+
+        <!-- Начало футера -->
+    <footer class="footer">
+        <p class="footer__text">
+            С использованием API <a href="https://thecatapi.com" target="_blank" class="footer__link">Dog CEO</a>.
+            Все права защищены пёсиками 🐾
+        </p>
+    </footer>
+    <!-- Конец футера -->
+
+    <script src="js/script.js"></script>
+</body>
+</html>
